@@ -1,0 +1,36 @@
+header {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    margin: 30px auto;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h2{color: white;}
+
+img{width: 100%;}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #4a90e2;
+    color: white;
+    font-family: Georgia, serif;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
+tr:nth-child(even){background-color: lightblue;}
+td:hover{background-color: lightgreen;}
+
+section{background-color: rgb(127, 121, 121);
+margin: 30px;
+padding: 10px;
+box-shadow: rgba(158, 158, 194, 0.1) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(162, 162, 217, 0.1) 0px 16px 48px;}
